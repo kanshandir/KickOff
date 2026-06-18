@@ -6,7 +6,7 @@ from config import BOT_TOKEN
 
 from handlers.registration import router as reg_router
 from handlers.profile import router as profile_router
-
+from handlers.games import router as games_router
 
 async def main():
 
@@ -16,7 +16,7 @@ async def main():
 
     dp.include_router(reg_router)
     dp.include_router(profile_router)
-
+    dp.include_router(games_router)
     print("Бот запущен")
 
     await dp.start_polling(bot)
