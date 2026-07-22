@@ -54,7 +54,7 @@ async def nearest_games(message: Message):
             f"🏟 {game['field_name']}\n\n"
             f"📍 {game['address']}\n"
             f"📅 {game['game_date']}\n\n"
-            f"👥 {current_players}/{game['max_players']}"
+            f"👥 {game['current_players']}/{game['max_players']}"
         )
 
         await message.answer(text, reply_markup=keyboard)
